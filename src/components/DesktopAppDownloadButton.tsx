@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
 import { MonitorDown } from "lucide-react";
 
-const RELEASE_API = "https://api.github.com/repos/ticnutai/deepfocus-zone/releases/latest";
-const RELEASE_PAGE = "https://github.com/ticnutai/deepfocus-zone/releases/latest";
+const RELEASE_API = "https://api.github.com/repos/ticnutai/lemaan-desktop-releases/releases/latest";
+const RELEASE_PAGE = "https://github.com/ticnutai/lemaan-desktop-releases/releases/latest";
 
 type ReleaseAsset = { name: string; browser_download_url: string };
 type LatestRelease = { tag_name?: string; assets?: ReleaseAsset[] };
